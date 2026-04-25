@@ -2,7 +2,7 @@
 
 ## Setup
 
-1. `cp .env.example .env`
+1. `cp envExample.txt .env`
 2. Fill Supabase and API values
 3. `npm install`
 4. `npm run dev`
